@@ -1,0 +1,68 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: black;
+}
+
+.intro {
+  background-image: url("venec.jpg");
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding: 80px 20px;
+  color: rgb(255, 238, 145);
+}
+
+.title {
+  font-size: 60px;
+  margin: 0;
+}
+
+.form {
+  background: rgb(255, 243, 173);
+  padding: 40px 20px;
+  text-align: center;
+}
+
+form {
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+label {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  box-sizing: border-box;
+}
+
+fieldset {
+  margin-top: 20px;
+  padding: 15px;
+}
+
+.btn {
+  background: #4a77c7;
+  color: white;
+  padding: 10px 16px;
+  margin-top: 10px;
+  width: auto;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-reset {
+  background: #ccc;
+  padding: 10px 16px;
+  margin-top: 10px;
+  width: auto;
+  border: none;
+  cursor: pointer;
+}
